@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bugsnag — Ellen Yang</title>
+<meta name="description" content="Bugsnag. Product design work by Ellen Yang.">
+<meta property="og:title" content="Bugsnag — Ellen Yang">
+<meta property="og:image" content="../images/home/image-asset.jpg">
+<link rel="icon" href="../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="">
+<header class="site-header">
+  <a class="wordmark" href="../">Ellen Yang</a>
+  <nav aria-label="Main"><a href="../" aria-current="page">Work</a><a href="../process/">Process</a><a href="../photos/">Photography</a><a href="../about/">About</a></nav>
+</header>
+<main>
+<article class="case">
+  <header class="case-head">
+    <a class="back" href="../#work">← All work</a>
+    <h1>Bugsnag</h1>
+    
+  </header>
+  <div class="prose">
+<h2>Building a new Stability Center dashboard and a new navigation</h2>
+<h3>What is it?</h3>
+<p>Having a Stability Center will give the Bugsnag app a better landing page that has more high level information including:</p>
+<ul>
+<li>What’s my application’s health (stability score)?</li>
+<li>How many errors currently needs to be reviewed?</li>
+<li>What’s my latest release?</li>
+</ul>
+<h3>How will it be used?</h3>
+<ul>
+<li>This page aims to give more context of where the user is in the app, make Bugsnag more valuable to senior/management level users who need to monitor the stability of multiple projects across a team in an organization so they can figure out whether they need to divert more attention to fixing bugs or building new features.</li>
+</ul>
+<p><strong>Each project will have it’s own “card” on the dashboard, we start by figuring out what information needs to go on each card.</strong></p>
+<p>After speaking with several existing Bugsnag users, we determined there are 3 things that would be valuable to show on each card:</p>
+<ul>
+<li>Stability overview (What’s my project’s health and stability?)</li>
+<li>Release overview (What’s my latest release?)</li>
+<li>Workflow overview (How is my team doing in dealing with these bugs?)</li>
+</ul>
+<p><strong>The project shown below is the TLDR version, for a more detailed case study, please view</strong> <a href="https://www.figma.com/proto/iGGhnnAhJDnXKS41cB8p3i/ellen-yang-bugnsag-stability-center?node-id=2%3A31&amp;page-id=0%3A1&amp;scaling=contain&amp;viewport=241%2C48%2C0.07" target="_blank" rel="noopener"><strong>here</strong></a><strong>.</strong></p>
+<p>Different card layout and content display explorations</p>
+<figure class="wide"><a href="../images/bugsnag/multi-proj-overview-wireframe.png" class="zoom"><img src="../images/bugsnag/multi-proj-overview-wireframe.png" alt="" loading="lazy" decoding="async"></a></figure>
+<figure class="wide"><a href="../images/bugsnag/multi-proj-overview-wireframe2.png" class="zoom"><img src="../images/bugsnag/multi-proj-overview-wireframe2.png" alt="" loading="lazy" decoding="async"></a></figure>
+<p>Exploring the idea of favoriting/starring a project, giving users the flexibility to pick projects they care about and pin them to the top for easier access</p>
+<figure class="wide"><a href="../images/bugsnag/multi-proj-overview-wireframe3.png" class="zoom"><img src="../images/bugsnag/multi-proj-overview-wireframe3.png" alt="" loading="lazy" decoding="async"></a></figure>
+<p>What should the look and feel of these cards be so the information on these can be consumed by first time and returning users without feeling overwhelmed?</p>
+<figure class="wide"><a href="../images/bugsnag/multi-proj-overview-hi.png" class="zoom"><img src="../images/bugsnag/multi-proj-overview-hi.png" alt="" loading="lazy" decoding="async"></a></figure>
+<p>What should we show when the project cards are loading, when the cards don’t have any data or when the users isn’t on the right plan?</p>
+<figure class="wide"><a href="../images/bugsnag/multi-proj-overview-loading.png" class="zoom"><img src="../images/bugsnag/multi-proj-overview-loading.png" alt="" loading="lazy" decoding="async"></a></figure>
+<p>How will the new overview page affect the current project selector? We decided that it was sensible to switch over to a hamburger side navigation menu for better navigation instead of the existing dropdown UI, the new overview page can also be accessed via the side nav.</p>
+<figure class="wide"><a href="../images/bugsnag/600-dashboard-overview-1x.png" class="zoom"><img src="../images/bugsnag/600-dashboard-overview-1x.png" alt="" loading="lazy" decoding="async"></a></figure>
+<p>In addition to accessing the new overview page, users will also be able to use the new side nav as the project selector to replace the old dropdown.</p>
+<figure class="wide"><a href="../images/bugsnag/side-nav-open.gif" class="zoom"><img src="../images/bugsnag/side-nav-open.gif" alt="" loading="lazy" decoding="async"></a></figure>
+<p>The old stability indicator is too limited when it comes to accessibility and depends solely on color and color alone so that was a big problem for color blind users. We decided to modify the stability indicator to add an addition text label with each indicator so people can still understand the health of their project even if they can’t distinguish using purely colors.</p>
+<figure class="wide"><a href="../images/bugsnag/stability-indicator-ellenyang.png" class="zoom"><img src="../images/bugsnag/stability-indicator-ellenyang.png" alt="" loading="lazy" decoding="async"></a></figure>
+<p>The new Stability Center</p>
+<figure class="wide"><a href="../images/bugsnag/new-stability-center-bugsnag-ellenyang.png" class="zoom"><img src="../images/bugsnag/new-stability-center-bugsnag-ellenyang.png" alt="" loading="lazy" decoding="async"></a></figure>
+  </div>
+  <a class="next" href="../webdesign/"><span class="eyebrow">Next project</span><span class="next-name">Web UI Design →</span></a>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="footer-links">
+    <a href="https://www.linkedin.com/in/ellenmwhy" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://www.instagram.com/ellen.why" target="_blank" rel="noopener">Instagram</a>
+    <span>© Ellen Yang</span>
+  </div>
+</footer>
+<div class="lightbox" hidden><img alt=""><button type="button" aria-label="Close">×</button></div>
+<script src="../site.js" defer></script>
+</body>
+</html>
