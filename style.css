@@ -78,7 +78,6 @@ main { padding: 0 var(--gutter); }
 .card-meta { display: flex; flex-direction: column; padding-top: 0.8rem; }
 .card-meta .name { font-size: 1.1rem; font-weight: 500; }
 .card-meta .sub, .card-meta .tag { font-size: 0.92rem; color: var(--muted); }
-.card-meta .tag::before { content: "🔒 "; font-size: 0.8em; }
 
 /* ---------- page heads ---------- */
 .page-head, .case-head { max-width: var(--wide); margin: 0 auto; padding: clamp(3rem, 9vh, 6rem) 0 2.5rem; }
