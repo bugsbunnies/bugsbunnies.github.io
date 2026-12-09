@@ -202,3 +202,32 @@ figure.linked a:hover img { transform: translateY(-2px); box-shadow: 0 12px 32px
 .gate-row .btn:disabled { opacity: .7; cursor: progress; }
 .gate-error { margin: 0.9rem 0 0; color: #a33a2a; font-size: 0.95rem; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------- side-project callout (Work page) ---------- */
+.callout {
+  display: flex; align-items: center; gap: clamp(1rem, 3vw, 2rem);
+  margin-top: clamp(2.5rem, 6vw, 4rem); padding: clamp(1.25rem, 3vw, 1.75rem) clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--line); border-radius: 8px; text-decoration: none;
+  transition: border-color .2s, background .2s;
+}
+.callout:hover { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 4%, var(--bg)); }
+.callout-art { flex: none; width: 3.5rem; }
+.callout-art svg { display: block; width: 100%; height: auto; }
+.callout-art .ln { stroke: var(--muted); stroke-width: 2; opacity: .55; }
+.callout-art .up { fill: color-mix(in srgb, var(--accent) 75%, var(--bg)); }
+.callout-art .dn { fill: #c98a7c; }
+.callout-text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.callout-text .eyebrow { margin-bottom: 0.3rem; }
+.callout-title { font-size: 1.25rem; font-weight: 500; line-height: 1.3; }
+.callout-desc { color: var(--muted); font-size: 0.98rem; }
+.callout-cta {
+  flex: none; padding: 0.65rem 1.2rem; border-radius: 999px; border: 1px solid var(--line);
+  font-size: 0.92rem; font-weight: 500; white-space: nowrap; transition: border-color .2s, color .2s;
+}
+.callout:hover .callout-cta { border-color: var(--accent); color: var(--accent); }
+@media (max-width: 640px) {
+  .callout { flex-wrap: wrap; align-items: flex-start; }
+  .callout-art { width: 2.75rem; }
+  .callout-text { flex-basis: calc(100% - 4rem); }
+  .callout-cta { margin-left: calc(2.75rem + clamp(1rem, 3vw, 2rem)); }
+}
